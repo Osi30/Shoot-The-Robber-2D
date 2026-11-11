@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - SpawnEdge
+  - Ground
+  - Jump
+  - Position
+  - PushManager
+  - Enemy
+  - Bullet
+  - Robber
+  - Background
+  - DifficultManagement
+  - GameOver
+  - PGround
+  - Score
+  - TargetPanel
+  - MusicPanel
+  - AchievePanel
+  - EndGround
+  - EnemySp
+  - Teleport
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - Ground
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 3583697917
+    locked: 0
+  - name: UI
+    uniqueID: 158983329
+    locked: 0
+  m_RenderingLayers:
+  - Default
